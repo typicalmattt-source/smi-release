@@ -158,7 +158,7 @@ local function sectionRange(from, to, done, total)
 end
 
 -- HTTP -------------------------------------------------------------------
-local function base() return "http://127.0.0.1:" .. portBox.Text end
+local function base() return "http://localhost:" .. portBox.Text end
 
 local function getJson(path)
 	local res = HttpService:RequestAsync({ Url = base() .. path, Method = "GET" })
